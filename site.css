@@ -226,12 +226,3 @@ h2, h3 { margin: 2rem 0 .8rem; font-size: clamp(1.55rem, 3.6vw, 2.03rem); line-h
     width: 4rem;
     height: 2.75rem;
 }
-.sg-photo {
-    display: block;
-    height: 3.5rem;
-    width: auto;
-    grid-area: 1 / 1;
-    align-self: center;
-    transform: rotate(62deg);
-    mix-blend-mode: multiply;
-}
