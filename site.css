@@ -218,10 +218,15 @@ h2, h3 { margin: 2rem 0 .8rem; font-size: clamp(1.55rem, 3.6vw, 2.03rem); line-h
     .site-main { width: 100%; padding: 0; }
 }
 
-.home-signature { display: inline-flex; align-items: center; gap: .25rem; }
+.home-signature {
+    display: inline-flex;
+    align-items: center;
+}
+.home-signature .wordmark::after { content: "\00a0"; }
 .guitar-link {
     display: inline-grid;
-    place-items: center;
+    align-items: center;
+    justify-items: start;
     grid-template-rows: 100%;
     width: 4rem;
     height: 2.75rem;
