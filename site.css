@@ -220,36 +220,18 @@ h2, h3 { margin: 2rem 0 .8rem; font-size: clamp(1.55rem, 3.6vw, 2.03rem); line-h
 
 .home-signature { display: inline-flex; align-items: center; gap: .25rem; }
 .guitar-link {
-    position: relative;
     display: inline-grid;
     place-items: center;
-    width: 2.75rem;
+    grid-template-rows: 100%;
+    width: 4rem;
     height: 2.75rem;
-    border-radius: 50%;
-    text-decoration: none;
-    line-height: 1;
 }
-.guitar { font-size: 1.65rem; transform-origin: 40% 75%; }
-.guitar-note {
-    position: absolute;
-    top: .1rem;
-    right: .1rem;
-    color: var(--link);
-    font: 700 .9rem/1 var(--serif);
-    opacity: 0;
-}
-.guitar-link:is(:hover, :focus-visible) { background: var(--tint); }
-.guitar-link:is(:hover, :focus-visible) .guitar-note { opacity: 1; }
-@media (prefers-reduced-motion: no-preference) {
-    .guitar-link:is(:hover, :focus-visible) .guitar { animation: guitar-strum .65s ease-in-out; }
-    .guitar-link:is(:hover, :focus-visible) .guitar-note { animation: guitar-note-rise .65s ease-out; }
-    @keyframes guitar-strum {
-        25% { transform: rotate(-14deg); }
-        55% { transform: rotate(10deg); }
-        80% { transform: rotate(-4deg); }
-    }
-    @keyframes guitar-note-rise {
-        from { opacity: 0; transform: translate(-.3rem, .5rem); }
-        to { opacity: 1; transform: translate(0, 0); }
-    }
+.sg-photo {
+    display: block;
+    height: 3.5rem;
+    width: auto;
+    grid-area: 1 / 1;
+    align-self: center;
+    transform: rotate(62deg);
+    mix-blend-mode: multiply;
 }
