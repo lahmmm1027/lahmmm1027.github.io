@@ -123,8 +123,8 @@ h1::before {
 .chinese-name {
     display: inline-block;
     color: var(--muted);
-    font: 400 clamp(1rem, 1.65vw, 1.3rem)/1.4 "Songti SC", SimSun, serif;
-    letter-spacing: .08em;
+    font: 400 .8125rem/1.4 "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+    letter-spacing: .025em;
     white-space: nowrap;
 }
 .profile-role { margin: 1.15rem 0 .15rem; font-weight: 580; }
