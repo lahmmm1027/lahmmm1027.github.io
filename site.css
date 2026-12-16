@@ -123,7 +123,7 @@ h1::before {
 .chinese-name {
     display: inline-block;
     color: var(--muted);
-    font: 400 .8125rem/1.4 "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+    font: 400 .875rem/1.4 "LXGW WenKai", "Kaiti SC", KaiTi, serif;
     letter-spacing: .025em;
     white-space: nowrap;
 }
