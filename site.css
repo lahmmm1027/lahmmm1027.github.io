@@ -120,6 +120,13 @@ h1::before {
     margin-bottom: 1.15rem;
     background: var(--accent);
 }
+.chinese-name {
+    display: inline-block;
+    color: var(--muted);
+    font: 400 clamp(1rem, 1.65vw, 1.3rem)/1.4 "Songti SC", SimSun, serif;
+    letter-spacing: .08em;
+    white-space: nowrap;
+}
 .profile-role { margin: 1.15rem 0 .15rem; font-weight: 580; }
 .profile-location { margin: 0; color: var(--muted); }
 .profile-links { display: flex; flex-wrap: wrap; gap: .45rem 1.15rem; margin-top: 1rem; font-size: .91rem; }
